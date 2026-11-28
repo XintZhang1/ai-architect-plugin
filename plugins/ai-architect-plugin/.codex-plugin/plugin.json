@@ -1,0 +1,16 @@
+{
+  "name": "ai-architect-plugin",
+  "version": "0.1.0",
+  "description": "Keep software engineering moving along the architecture, with minimal sufficient checks and real examples.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "AI Architect",
+    "shortDescription": "沿架构主线完成开发，轻量检查，真实样例验证。",
+    "longDescription": "软件工程提示词插件：按任务规模安排设计与实现，用极少量单测和冒烟确认关键流程，完成后验证真实样例，并在问题得到回答后结束检查。",
+    "category": "Developer Tools",
+    "defaultPrompt": [
+      "使用 AI Architect 沿项目架构推进当前任务，用必要的轻量检查和真实样例验证结果。"
+    ]
+  }
+}

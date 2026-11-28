@@ -1,0 +1,15 @@
+{
+  "name": "ai-architect-marketplace",
+  "interface": {
+    "displayName": "AI Architect"
+  },
+  "plugins": [
+    {
+      "name": "ai-architect-plugin",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ai-architect-plugin"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "description": "Load AI Architect's engineering principles at session and subagent start.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command \"& ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT') + '/hooks/inject.ps1')\"",
+            "timeout": 10,
+            "additionalContextLimit": 1200
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command \"& ([Environment]::GetEnvironmentVariable('PLUGIN_ROOT') + '/hooks/inject.ps1')\"",
+            "timeout": 10,
+            "additionalContextLimit": 1200
+          }
+        ]
+      }
+    ]
+  }
+}
